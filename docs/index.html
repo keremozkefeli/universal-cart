@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Universal Cart — One wishlist for every platform</title>
+  <meta name="description" content="Save items from Vestiaire, Vinted, Depop, Farfetch and hundreds more into one seamless cart. Free Chrome extension. No account needed.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ── Nav ─────────────────────────────────────────────────────────────── -->
+  <nav class="nav" id="nav">
+    <div class="container nav-inner">
+      <a href="/" class="logo">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/>
+          <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/>
+        </svg>
+        Universal Cart
+      </a>
+      <div class="nav-links">
+        <a href="#how">How it works</a>
+        <a href="#features">Features</a>
+        <a href="privacy.html">Privacy</a>
+      </div>
+      <a href="#install" class="btn btn-dark btn-sm">Add to Chrome</a>
+    </div>
+  </nav>
+
+  <!-- ── Hero ────────────────────────────────────────────────────────────── -->
+  <section class="hero">
+    <div class="container hero-inner">
+      <div class="hero-text reveal">
+        <div class="badge">Free Chrome Extension</div>
+        <h1>Save the find<br>before it's gone.</h1>
+        <p class="hero-sub">One cart for Vestiaire, Vinted, Depop, Farfetch and everywhere else you shop. Browse across every platform, save anything, compare when you're ready.</p>
+        <div class="hero-actions">
+          <a href="#install" class="btn btn-dark">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/></svg>
+            Add to Chrome — It's Free
+          </a>
+          <span class="hero-note">Works on 1,000+ sites · No account needed</span>
+        </div>
+      </div>
+
+      <div class="hero-visual reveal reveal-delay">
+        <!-- Browser chrome -->
+        <div class="browser">
+          <div class="browser-bar">
+            <div class="browser-dots">
+              <span></span><span></span><span></span>
+            </div>
+            <div class="browser-url">vestiaire.com/women-bags</div>
+          </div>
+          <div class="browser-content">
+            <!-- Extension popup mockup -->
+            <div class="popup-mock">
+              <div class="popup-header">
+                <div class="popup-title-group">
+                  <span class="popup-title">Saved</span>
+                  <span class="popup-count">6 items</span>
+                </div>
+                <div class="popup-pill">£1,843</div>
+              </div>
+              <div class="popup-chips">
+                <span class="pchip active">All</span>
+                <span class="pchip">Bags</span>
+                <span class="pchip">Tops</span>
+                <span class="pchip">Shoes</span>
+              </div>
+              <div class="popup-grid">
+                <div class="pcard">
+                  <div class="pcard-img" style="background: linear-gradient(135deg, #e8ddd0 0%, #c9b99a 100%);">
+                    <div class="pcard-remove">×</div>
+                  </div>
+                  <div class="pcard-info">
+                    <span class="pcard-site">vestiaire</span>
+                    <span class="pcard-name">Chanel Classic Flap</span>
+                    <span class="pcard-price">£1,240</span>
+                  </div>
+                </div>
+                <div class="pcard">
+                  <div class="pcard-img" style="background: linear-gradient(135deg, #dde0d8 0%, #b8c0ae 100%);">
+                    <div class="pcard-remove">×</div>
+                  </div>
+                  <div class="pcard-info">
+                    <span class="pcard-site">depop</span>
+                    <span class="pcard-name">Vintage Levi's 501</span>
+                    <span class="pcard-price">£48</span>
+                  </div>
+                </div>
+                <div class="pcard">
+                  <div class="pcard-img" style="background: linear-gradient(135deg, #e0d8dc 0%, #c4aab4 100%);">
+                    <div class="pcard-remove">×</div>
+                  </div>
+                  <div class="pcard-info">
+                    <span class="pcard-site">vinted</span>
+                    <span class="pcard-name">Acne Studios Scarf</span>
+                    <span class="pcard-price">£85</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Floating add button (appears on page behind) -->
+        <div class="float-btn-demo">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/></svg>
+          Add to Cart
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── Platforms ────────────────────────────────────────────────────────── -->
+  <section class="platforms">
+    <div class="container">
+      <p class="platforms-label">Works across every platform you use</p>
+      <div class="platforms-scroll">
+        <div class="platforms-track">
+          <span>Vestiaire Collective</span>
+          <span class="dot">·</span>
+          <span>Vinted</span>
+          <span class="dot">·</span>
+          <span>Depop</span>
+          <span class="dot">·</span>
+          <span>Farfetch</span>
+          <span class="dot">·</span>
+          <span>The RealReal</span>
+          <span class="dot">·</span>
+          <span>eBay</span>
+          <span class="dot">·</span>
+          <span>Etsy</span>
+          <span class="dot">·</span>
+          <span>ASOS Marketplace</span>
+          <span class="dot">·</span>
+          <span>Sellpy</span>
+          <span class="dot">·</span>
+          <span>ThredUp</span>
+          <span class="dot">·</span>
+          <span>Poshmark</span>
+          <span class="dot">·</span>
+          <span>Rebelle</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── How it works ─────────────────────────────────────────────────────── -->
+  <section class="how" id="how">
+    <div class="container">
+      <div class="section-header reveal">
+        <h2>From scroll to decision,<br><em>in one place.</em></h2>
+        <p class="section-sub">Secondhand shopping means jumping between platforms. Universal Cart keeps everything together while you browse.</p>
+      </div>
+
+      <div class="steps">
+        <div class="step reveal">
+          <div class="step-num">01</div>
+          <div class="step-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/>
+            </svg>
+          </div>
+          <h3>Browse freely</h3>
+          <p>Jump between Vestiaire, Vinted, Depop and anywhere else. When you land on a product page, a subtle button appears automatically.</p>
+        </div>
+        <div class="step-line reveal"></div>
+        <div class="step reveal reveal-delay">
+          <div class="step-num">02</div>
+          <div class="step-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/>
+              <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/>
+            </svg>
+          </div>
+          <h3>Save in one click</h3>
+          <p>Click Add to Cart and the item — image, price, and link — is saved locally in your browser. No account, no sign-up, no data sent anywhere.</p>
+        </div>
+        <div class="step-line reveal"></div>
+        <div class="step reveal reveal-delay-2">
+          <div class="step-num">03</div>
+          <div class="step-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/>
+            </svg>
+          </div>
+          <h3>Compare and decide</h3>
+          <p>Open your cart to see everything side by side. Filter by category, click through to any item, and buy when you're sure.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── Features ─────────────────────────────────────────────────────────── -->
+  <section class="features" id="features">
+    <div class="container">
+      <div class="section-header reveal">
+        <h2>Built for how you actually<br><em>shop secondhand.</em></h2>
+      </div>
+
+      <div class="feature-grid">
+        <div class="feature-card feature-card-large reveal">
+          <div class="feature-tag">Universal</div>
+          <h3>Works on any site,<br>automatically</h3>
+          <p>Detects product names, prices and images using three different methods — so it works on obscure boutiques and major platforms alike, even ones that block image sharing.</p>
+          <div class="feature-visual sites-visual">
+            <div class="site-pill">vestiaire.com</div>
+            <div class="site-pill">vinted.co.uk</div>
+            <div class="site-pill">depop.com</div>
+            <div class="site-pill">farfetch.com</div>
+            <div class="site-pill">ebay.co.uk</div>
+            <div class="site-pill">etsy.com</div>
+            <div class="site-pill">therealreal.com</div>
+            <div class="site-pill">+ 1,000 more</div>
+          </div>
+        </div>
+
+        <div class="feature-card reveal reveal-delay">
+          <div class="feature-tag">Organised</div>
+          <h3>Filter by category</h3>
+          <p>Tops, bottoms, shoes, bags — your saved items are sorted automatically so you can focus on what you're actually looking for.</p>
+          <div class="feature-visual chips-visual">
+            <span class="fchip fchip-active">All</span>
+            <span class="fchip">Bags</span>
+            <span class="fchip">Tops</span>
+            <span class="fchip">Shoes</span>
+            <span class="fchip">Bottoms</span>
+          </div>
+        </div>
+
+        <div class="feature-card reveal">
+          <div class="feature-tag">Reliable</div>
+          <h3>Images always<br>show up</h3>
+          <p>Some platforms block their images from appearing outside their site. When that happens, we screenshot the product image at save-time and store it locally.</p>
+          <div class="feature-visual screenshot-visual">
+            <div class="screenshot-before">
+              <span>Other tools</span>
+              <div class="broken-img">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#ccc" stroke-width="1.5"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><polyline points="21 15 16 10 5 21"/></svg>
+              </div>
+            </div>
+            <div class="screenshot-arrow">→</div>
+            <div class="screenshot-after">
+              <span>Universal Cart</span>
+              <div class="good-img" style="background: linear-gradient(135deg, #e8ddd0, #c9b99a)"></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="feature-card reveal reveal-delay">
+          <div class="feature-tag">Fast</div>
+          <h3>Opens instantly,<br>no loading</h3>
+          <p>Everything is stored directly in your browser. Your cart opens in milliseconds because there are no servers to wait for.</p>
+          <div class="feature-visual speed-visual">
+            <div class="speed-bar">
+              <div class="speed-fill"></div>
+            </div>
+            <span class="speed-label">Instant</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── Privacy ───────────────────────────────────────────────────────────── -->
+  <section class="privacy-section">
+    <div class="container">
+      <div class="privacy-inner reveal">
+        <div class="privacy-text">
+          <div class="badge badge-light">Privacy First</div>
+          <h2>Nothing leaves<br>your browser.</h2>
+          <p>Tools like Honey and Capital One Shopping have faced criticism for tracking your browsing and harvesting shopping data. Universal Cart works entirely offline — your saved items, your images, your prices, stored only on your device. We have no servers, no account system, and no way to see what you save.</p>
+          <a href="privacy.html" class="privacy-link">Read our privacy policy →</a>
+        </div>
+        <div class="privacy-graphic">
+          <div class="privacy-device">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8m-4-4v4"/>
+            </svg>
+            <span>Your browser</span>
+          </div>
+          <div class="privacy-lock">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#c4a882" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="3" y="11" width="18" height="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/>
+            </svg>
+          </div>
+          <div class="privacy-cloud-no">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#ddd" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M18 10h-1.26A8 8 0 1 0 9 20h9a5 5 0 0 0 0-10z"/>
+              <line x1="4" y1="4" x2="20" y2="20" stroke="#e03e3e" stroke-width="2"/>
+            </svg>
+            <span>No servers</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── Install ───────────────────────────────────────────────────────────── -->
+  <section class="install" id="install">
+    <div class="container">
+      <div class="install-inner reveal">
+        <h2>Start saving finds<br><em>in seconds.</em></h2>
+        <p>Free, no account, one click to install.</p>
+        <a href="#" class="btn btn-dark btn-lg">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/></svg>
+          Add to Chrome — It's Free
+        </a>
+        <span class="install-note">Chrome · No account required · Your data stays on your device</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── Footer ────────────────────────────────────────────────────────────── -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <a href="/" class="logo logo-footer">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/></svg>
+        Universal Cart
+      </a>
+      <div class="footer-links">
+        <a href="#how">How it works</a>
+        <a href="privacy.html">Privacy</a>
+        <a href="https://github.com/KikoKerem/universal-cart" target="_blank" rel="noopener">GitHub</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>

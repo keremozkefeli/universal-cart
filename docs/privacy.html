@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Privacy Policy — Universal Cart</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <style>
+    .policy { max-width: 680px; margin: 0 auto; padding: 120px 32px 100px; }
+    .policy h1 { font-size: 40px; margin-bottom: 8px; }
+    .policy .updated { font-size: 13px; color: var(--light); margin-bottom: 48px; }
+    .policy h2 { font-size: 20px; font-family: 'Inter', sans-serif; font-weight: 600; margin: 36px 0 12px; }
+    .policy p, .policy li { font-size: 15px; color: var(--mid); line-height: 1.7; margin-bottom: 14px; }
+    .policy ul { padding-left: 20px; }
+    .policy li { margin-bottom: 8px; }
+    .policy a { color: var(--dark); }
+  </style>
+</head>
+<body>
+
+  <nav class="nav scrolled" id="nav">
+    <div class="container nav-inner">
+      <a href="/" class="logo">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/></svg>
+        Universal Cart
+      </a>
+      <div class="nav-links">
+        <a href="/#how">How it works</a>
+        <a href="/#features">Features</a>
+        <a href="privacy.html">Privacy</a>
+      </div>
+      <a href="/#install" class="btn btn-dark btn-sm">Add to Chrome</a>
+    </div>
+  </nav>
+
+  <div class="policy">
+    <h1>Privacy Policy</h1>
+    <p class="updated">Last updated: June 2026</p>
+
+    <h2>The short version</h2>
+    <p>Universal Cart stores everything locally on your device. Nothing you save is sent to any server. We have no backend, no database, and no way to see what you add to your cart.</p>
+
+    <h2>What we collect</h2>
+    <p>When you add an item to your cart, the extension reads the following from the product page you are visiting:</p>
+    <ul>
+      <li>Product name</li>
+      <li>Price (if displayed on the page)</li>
+      <li>Product image URL or a screenshot of the product image</li>
+      <li>The URL of the product page</li>
+      <li>The website's domain name</li>
+    </ul>
+    <p>This information is stored exclusively in <strong>chrome.storage.local</strong> — a storage area built into Chrome that lives entirely on your device. It is never transmitted, uploaded, or shared.</p>
+
+    <h2>What we do not collect</h2>
+    <ul>
+      <li>Your name, email address, or any personal information</li>
+      <li>Your browsing history</li>
+      <li>Which sites you visit (outside of product pages where you actively click Add to Cart)</li>
+      <li>Any payment information</li>
+      <li>Analytics or usage data</li>
+    </ul>
+
+    <h2>Permissions</h2>
+    <p>Universal Cart requests the following Chrome permissions:</p>
+    <ul>
+      <li><strong>storage</strong> — to save your cart locally on your device</li>
+      <li><strong>activeTab</strong> — to read product information from the page you are currently viewing, only when you interact with the extension</li>
+      <li><strong>tabs</strong> — to open product links in new tabs when you click them in your cart</li>
+      <li><strong>host_permissions (all URLs)</strong> — to detect products on any website you visit. The extension reads page content only to find product data; it does not record or transmit your browsing activity.</li>
+    </ul>
+
+    <h2>Screenshots</h2>
+    <p>On some websites, product images are blocked from loading outside of that site. In those cases, the extension may take a cropped screenshot of the product image at the moment you click Add to Cart. This screenshot is stored locally on your device alongside the other product data. It is never sent anywhere.</p>
+
+    <h2>Third-party services</h2>
+    <p>Universal Cart does not use any third-party analytics, advertising, or tracking services. We do not embed Google Analytics, Facebook Pixel, or any similar technology.</p>
+
+    <h2>Data deletion</h2>
+    <p>You can clear your cart at any time from within the extension by opening the cart and selecting Clear all items. Uninstalling the extension removes all locally stored data permanently.</p>
+
+    <h2>Changes to this policy</h2>
+    <p>If this policy changes in a meaningful way, we will update the date at the top of this page. Any future version that involves data leaving your device will be clearly communicated before the update takes effect.</p>
+
+    <h2>Contact</h2>
+    <p>Questions? Reach out at <a href="mailto:keremozkefeli@gmail.com">keremozkefeli@gmail.com</a></p>
+  </div>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <a href="/" class="logo logo-footer">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/></svg>
+        Universal Cart
+      </a>
+      <div class="footer-links">
+        <a href="/">Home</a>
+        <a href="privacy.html">Privacy</a>
+        <a href="https://github.com/KikoKerem/universal-cart" target="_blank" rel="noopener">GitHub</a>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
