@@ -1,0 +1,22 @@
+{
+  "manifest_version": 3,
+  "name": "Universal Cart",
+  "version": "1.0.0",
+  "description": "Add items from any website to a single cross-site shopping cart",
+  "permissions": ["storage", "activeTab", "tabs"],
+  "host_permissions": ["http://*/*", "https://*/*"],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "content_scripts": [
+    {
+      "matches": ["http://*/*", "https://*/*"],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ],
+  "action": {
+    "default_popup": "popup/popup.html",
+    "default_title": "Universal Cart"
+  }
+}
